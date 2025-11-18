@@ -1,3 +1,5 @@
 fastapi
-uvicorn[standard]
-pydantic
+uvicorn
+bcrypt
+pyjwt
+python-multipart
